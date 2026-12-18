@@ -6,7 +6,7 @@
 
 > **当前状态：Beta阶段，还有部分功能没有对齐，但当前处于可用状态**
 
-[发布与下载](../../releases) · [AutoPlay 桌面版](https://github.com/hehedi/AutoPlay) · [关联软件](#related-apps) · [图文介绍](https://www.bilibili.com/opus/1261109162464509972) · [授权条款](LICENSE)
+[发布与下载](../../releases) · [AutoPlay 桌面版](https://github.com/hehedi/AutoPlay) · [关联软件](#related-apps) · [图文介绍](https://www.bilibili.com/opus/1261109162464509972) · [授权条款](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)
 
 免费 · **Android 8.0+（仅 64 位）** · 手机 / 平板 / TV 模式 · 多语言
 
@@ -81,6 +81,6 @@ AutoPlay 最初只是 AutoCard 素材浏览器里的一个快速预览窗口，�
 
 内置多语言，可在「软件设置 → 语言」中切换，同时支持在设置中自定义软件字体与歌词字体。
 
-本软件**免费使用，采用专有授权，不公开源代码**。使用与分发限制请参阅 [`LICENSE`](LICENSE)。第三方组件的许可声明见软件“关于”页面；随包内置的 LGPL 共享组件（FFmpeg 9.0.2 等）对应源代码归档随发布版本在 [Mobile FFmpeg](https://github.com/hehedi/AutoPlay/tree/main/AutoPlay-Android-FFmpeg-LGPL-sources) 一并提供，不包含 GPL 组件。
+本软件**免费使用，采用专有授权，不公开源代码**。使用与分发限制请参阅 [`LICENSE`](https://github.com/hehedi/AutoPlay/blob/main/LICENSE)。第三方组件的许可声明见软件“关于”页面；随包内置的 LGPL 共享组件（FFmpeg 9.0.2 等）对应源代码归档随发布版本在 [Mobile FFmpeg](https://github.com/hehedi/AutoPlay/tree/main/AutoPlay-Android-FFmpeg-LGPL-sources) 一并提供，不包含 GPL 组件。
 
 Copyright © 2026 **hehedi**. All Rights Reserved.
