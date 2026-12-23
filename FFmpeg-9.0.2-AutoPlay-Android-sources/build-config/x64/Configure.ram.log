@@ -1,0 +1,126 @@
+install prefix            /usr/local
+source path               /tmp/ap-hevc-ram/ffmpeg-9.0.2
+C compiler                /tmp/ap-hevc-ram/llvm-linux/toolchain/usr/lib/llvm-20/bin/clang --target=x86_64-linux-android26 --sysroot=/tmp/ap-hevc-ram/ndk/sysroot -resource-dir=/tmp/ap-hevc-ram/ndk/lib/clang/21
+C library                 bionic
+host C compiler           /usr/bin/gcc
+host C library            glibc
+ARCH                      x86 (generic)
+big-endian                no
+runtime cpu detection     yes
+standalone assembly       yes
+x86 assembler             /usr/bin/nasm
+MMX enabled               yes
+MMXEXT enabled            yes
+SSE enabled               yes
+SSSE3 enabled             yes
+AESNI enabled             yes
+CLMUL enabled             yes
+AVX enabled               yes
+AVX2 enabled              yes
+AVX-512 enabled           yes
+AVX-512ICL enabled        yes
+XOP enabled               yes
+FMA3 enabled              yes
+FMA4 enabled              yes
+i686 features enabled     yes
+CMOV is fast              yes
+EBX available             yes
+EBP available             yes
+debug symbols             no
+strip symbols             no
+optimize for size         no
+optimizations             yes
+static                    no
+shared                    yes
+network support           no
+threading support         pthreads
+safe bitstream reader     yes
+texi2html enabled         no
+perl enabled              yes
+pod2man enabled           yes
+makeinfo enabled          no
+makeinfo supports HTML    no
+experimental features     yes
+xmllint enabled           no
+
+External libraries:
+zlib
+
+External libraries providing hardware acceleration:
+
+Libraries:
+avcodec                 avutil                  swscale
+avformat                swresample
+
+Programs:
+
+Enabled decoders:
+aac                     hq_hqa                  pcm_s32be
+aac_latm                hqx                     pcm_s32le
+ac3                     huffyuv                 pcm_u8
+ac3_fixed               mjpeg                   pgssub
+adpcm_ima_qt            mlp                     prores
+adpcm_ima_wav           movtext                 rawvideo
+adpcm_ms                mp1                     ssa
+alac                    mp2                     subrip
+ape                     mp2float                svq1
+ass                     mp3                     svq3
+cfhd                    mpeg2video              text
+cinepak                 mpeg4                   truehd
+dca                     msmpeg4v2               utvideo
+dnxhd                   msmpeg4v3               vc1
+dsd_lsbf                opus                    vorbis
+dsd_lsbf_planar         pcm_alaw                vp6
+dsd_msbf                pcm_bluray              vp6a
+dsd_msbf_planar         pcm_dvd                 vp6f
+dvbsub                  pcm_f32be               vp8
+dvdsub                  pcm_f32le               vp9
+dvvideo                 pcm_f64be               wavpack
+eac3                    pcm_f64le               webvtt
+ffv1                    pcm_mulaw               wmapro
+flac                    pcm_s16be               wmav1
+flv                     pcm_s16le               wmav2
+h263                    pcm_s16le_planar        wmv1
+h264                    pcm_s24be               wmv2
+hevc                    pcm_s24le               wmv3
+
+Enabled encoders:
+
+Enabled hwaccels:
+
+Enabled parsers:
+aac                     hevc                    opus
+aac_latm                mjpeg                   vc1
+ac3                     mlp                     vorbis
+dca                     mpeg4video              vp8
+flac                    mpegaudio               vp9
+h264                    mpegvideo
+
+Enabled demuxers:
+aac                     flac                    mpegvideo
+aiff                    flv                     mxf
+ape                     iff                     ogg
+asf                     m4v                     srt
+ass                     matroska                wav
+avi                     mov                     webvtt
+caf                     mp3                     wv
+dsf                     mpegps
+dv                      mpegts
+
+Enabled muxers:
+
+Enabled protocols:
+
+Enabled filters:
+
+Enabled bsfs:
+dca_core                hevc_mp4toannexb        vp9_superframe_split
+h264_mp4toannexb        truehd_core
+
+Enabled indevs:
+
+Enabled outdevs:
+
+License: LGPL version 2.1 or later
+
+WARNING: pkg-config not found, library detection may fail.
