@@ -10,6 +10,8 @@
 
 免费 · **Android 8.0+（仅 64 位）** · 手机 / 平板 / TV 模式 · 多语言
 
+## iOS正在适配，将在不久的将来登场
+
 AutoPlay 的移动端版本，在应用内也提供**AutoLibrary**（可在设置内关闭）。除了常见音视频与图片，也能直接打开 PSD / PSB、OpenEXR、图像序列、GIF / WebP 动图与 Motion Photo，内置 HDR / 杜比视界适配、3D LUT 预览、逐帧定位、A/B 对比、音画波形图表与字幕浏览器等工具，并与桌面端共用同一套响应式界面与交互逻辑。
 
 内置「字幕浏览器」与「在线元数据」两款官方插件，也支持通过插件页面载入适配的 `.autoplayex` 扩展；开放 API 说明见：[查看 API 开放手册](https://github.com/hehedi/AutoPlay-Plugins)
